@@ -1,0 +1,30 @@
+[
+  {
+    "id":1,
+    "category":"General Knowledge",
+    "question":"What is the capital city of France?",
+    "choices":["Paris","Berlin","Rome","Madrid"],
+    "answerIndex":0
+  },
+  {
+    "id":2,
+    "category":"Science",
+    "question":"What planet is known as the Red Planet?",
+    "choices":["Venus","Mars","Jupiter","Saturn"],
+    "answerIndex":1
+  },
+  {
+    "id":3,
+    "category":"Math",
+    "question":"What is 7 × 8?",
+    "choices":["54","56","58","64"],
+    "answerIndex":1
+  },
+  {
+    "id":4,
+    "category":"History",
+    "question":"Who wrote the Declaration of Independence (principal author)?",
+    "choices":["George Washington","Benjamin Franklin","Thomas Jefferson","John Adams"],
+    "answerIndex":2
+  }
+]

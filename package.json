@@ -1,0 +1,14 @@
+{
+  "name": "quiz-game",
+  "version": "1.0.0",
+  "description": "A small quiz game built with vanilla JavaScript",
+  "main": "src/quiz.js",
+  "scripts": {
+    "test": "jest --detectOpenHandles"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}

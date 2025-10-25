@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Quiz Game</h1>
+    <div id="game-area" class="card">
+      <div id="loading">Loading questions...</div>
+      <div id="question-screen" class="hidden">
+        <div class="meta">
+          <div id="progress">Question 1 / 1</div>
+          <div id="timer">⏱️ <span id="time-left">10</span>s</div>
+        </div>
+        <div id="question-text" class="question-text"></div>
+        <div id="choices" class="choices"></div>
+        <div id="feedback" class="feedback"></div>
+        <div class="controls">
+          <button id="next-btn" class="btn" disabled>Next</button>
+        </div>
+      </div>
+      <div id="end-screen" class="hidden">
+        <h2>Game Over</h2>
+        <p id="final-score">Your score: 0 / 0</p>
+        <div id="leaderboard-entry">
+          <input id="player-name" placeholder="Enter your name" />
+          <button id="save-score" class="btn">Save to leaderboard</button>
+        </div>
+        <h3>Leaderboard</h3>
+        <ol id="leaderboard"></ol>
+        <button id="restart-btn" class="btn">Play Again</button>
+      </div>
+    </div>
+  </main>
+  <script src="src/quiz.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
